@@ -1,0 +1,20 @@
+Conclusiones:
+
+Este framework de automatizacion de pruebas UI esta realizado con
+(Serenity BDD + Selenium + Java + POM)
+usando Java 20 y Gradle 8.10
+
+La opcion 1 de UI elegida para automatizar
+Se automatizo usando BDD con el gherkin para crear test que pueda ser entendido por cualquier usuario
+Con estos paso creados por gherkin se puede reutilizar los pasos para poder utilizarlos en otro escenario
+De esta forma reducimos el tiempo de automatizacion aplicando beunas practicas y tambien podemos generar mejores reportes para presentar el estado de las pruebas
+Sobre la pagina automatizada
+Se puede ingresar directamente sin necesidad de crear un test de precondicion de logueo
+Los elementos tienen id para facilitar su busqueda lo que facilita la captura de elementos y su automatizacion evitando que el test se pueda romper por cambios en la UI
+
+
+Importante:
+Los siguientes puntos se encuentran descritos dentro del archivo README.md dentro de cada proyecto
+1. Video demostrativo (link) https://jam.dev/c/f61f811e-e540-4564-9701-758ca81c3915
+2. Instrucciones y comandos de Ejecucion detalladas
+3. Structura del proyecto

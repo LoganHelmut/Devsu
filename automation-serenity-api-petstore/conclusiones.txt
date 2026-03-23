@@ -1,0 +1,18 @@
+Conclusiones:
+
+Este framework de automatizacion de pruebas API esta realizado con
+(Serenity BDD + RestAssured + Java + ScreenPlay)
+usando Java 20 y Gradle 8.10
+
+La opcion 2 de APIs elegida para automatizar he notado que los endpoints no necesitan Token para ser consumidos
+Los endpoints usan los verbos correctos de POST, PUT y GET
+Los campos que se envian en el body no tienen validaciones de datos
+
+Para este proyecto se implemento BDD usando gherkin para describir los escenarios de las pruebas
+permitiendo reutilziar los pasos automatizados en otros escenarios tambien nos permite tener los casos de prueba mejor documentados y que puedan ser entendidos por todos los miembros del equipo
+
+Importante:
+Los siguientes puntos se encuentran descritos dentro del archivo README.md dentro de cada proyecto
+1. Video demostrativo (link) https://jam.dev/c/1a9fb411-e316-4f8e-b59b-1c7a2583ac5a
+2. Instrucciones y comandos de Ejecucion detalladas
+3. Structura del proyecto
